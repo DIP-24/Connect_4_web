@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: grid;
+    place-items: center;
+    background-color: rgb(85, 149, 149);
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(255, 255, 0);
+    background-color: rgb(135, 233, 253);
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.board{
+    height: 30rem;
+    width: 35rem;
+    border-radius: 10px;
+    background-color: rgb(0, 0, 177);
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+}
+
+ul{
+    display: grid;
+    place-items: center;
+}
+ul p {
+    margin: 5px;
+    height: 3rem;
+    width: 3rem;
+    border-radius: 50%;
+    background-color: whitesmoke;
+}
+ul:hover{
+    cursor: pointer;
+    background-color: rgb(0, 0, 217);
+    border-radius: 10px;
+}
